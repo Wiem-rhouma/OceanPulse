@@ -1,0 +1,7 @@
+request_id,event,layer,table,predicate,reason,version_before,version_after,rows_deleted,rows_remaining,note,event_time_utc
+DEL-cb06992b,DELETE,bronze,demo3_bronze,flag = 'NOR',SIMULATED erasure request: remove all records of one flag,0,1,21125,90226,,2026-12-05 18:49:53
+DEL-cb06992b,DELETE,gold,demo3_gold,flag = 'NOR',SIMULATED erasure request: remove all records of one flag,0,1,1,52,,2026-12-05 18:49:54
+DEL-cb06992b,DELETE,silver,demo3_silver,flag = 'NOR',SIMULATED erasure request: remove all records of one flag,0,1,21125,90226,,2026-12-05 18:49:53
+DEL-cb06992b,VACUUM,bronze,demo3_bronze,flag = 'NOR',SIMULATED erasure request: remove all records of one flag,3,3,0,90226,1 file(s) physically removed,2026-12-05 18:49:54
+DEL-cb06992b,VACUUM,gold,demo3_gold,flag = 'NOR',SIMULATED erasure request: remove all records of one flag,3,3,0,52,1 file(s) physically removed,2026-12-05 18:49:54
+DEL-cb06992b,VACUUM,silver,demo3_silver,flag = 'NOR',SIMULATED erasure request: remove all records of one flag,3,3,0,90226,1 file(s) physically removed,2026-12-05 18:49:54

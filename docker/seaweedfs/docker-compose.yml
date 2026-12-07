@@ -1,0 +1,22 @@
+services:
+  seaweedfs:
+    image: chrislusf/seaweedfs:4.48
+    container_name: oceanpulse-seaweedfs
+    command: >
+      mini
+      -dir=/data
+      -s3
+      -s3.config=/etc/seaweedfs/s3.json
+      -webdav=false
+    ports:
+      - "9333:9333"
+      - "8080:8080"
+      - "8888:8888"
+      - "8333:8333"
+    volumes:
+      - seaweedfs_data:/data
+      - ../../config/seaweedfs/s3.json:/etc/seaweedfs/s3.json:ro
+    restart: unless-stopped
+
+volumes:
+  seaweedfs_data:

@@ -1,0 +1,58 @@
+section,check,result,detail
+chain,"3,284 source CSV files in the inventory",OK,3284 files
+chain,"source total = 1,072,579,934 rows",OK,"1,072,579,934"
+chain,2012: source = Bronze = Silver,OK,"13,075,812 / 13,075,812 / 13,075,812"
+chain,2012: gold_effort_by_time records and fishing hours match,OK,"records=13,075,812 hours=7,723,145.3"
+chain,2012: gold_effort_by_area records and fishing hours match,OK,"records=13,075,812 hours=7,723,145.3"
+chain,2012: gold_effort_by_flag_gear records and fishing hours match,OK,"records=13,075,812 hours=7,723,145.3"
+chain,2013: source = Bronze = Silver,OK,"47,302,725 / 47,302,725 / 47,302,725"
+chain,2013: gold_effort_by_time records and fishing hours match,OK,"records=47,302,725 hours=21,560,197.5"
+chain,2013: gold_effort_by_area records and fishing hours match,OK,"records=47,302,725 hours=21,560,197.5"
+chain,2013: gold_effort_by_flag_gear records and fishing hours match,OK,"records=47,302,725 hours=21,560,197.5"
+chain,2014: source = Bronze = Silver,OK,"58,082,821 / 58,082,821 / 58,082,821"
+chain,2014: gold_effort_by_time records and fishing hours match,OK,"records=58,082,821 hours=27,687,241.0"
+chain,2014: gold_effort_by_area records and fishing hours match,OK,"records=58,082,821 hours=27,687,241.0"
+chain,2014: gold_effort_by_flag_gear records and fishing hours match,OK,"records=58,082,821 hours=27,687,241.0"
+chain,2015: source = Bronze = Silver,OK,"71,545,094 / 71,545,094 / 71,545,094"
+chain,2015: gold_effort_by_time records and fishing hours match,OK,"records=71,545,094 hours=31,585,369.7"
+chain,2015: gold_effort_by_area records and fishing hours match,OK,"records=71,545,094 hours=31,585,369.7"
+chain,2015: gold_effort_by_flag_gear records and fishing hours match,OK,"records=71,545,094 hours=31,585,369.7"
+chain,2016: source = Bronze = Silver,OK,"98,763,593 / 98,763,593 / 98,763,593"
+chain,2016: gold_effort_by_time records and fishing hours match,OK,"records=98,763,593 hours=38,643,076.1"
+chain,2016: gold_effort_by_area records and fishing hours match,OK,"records=98,763,593 hours=38,643,076.1"
+chain,2016: gold_effort_by_flag_gear records and fishing hours match,OK,"records=98,763,593 hours=38,643,076.1"
+chain,2017: source = Bronze = Silver,OK,"149,032,490 / 149,032,490 / 149,032,490"
+chain,2017: gold_effort_by_time records and fishing hours match,OK,"records=149,032,490 hours=44,270,127.7"
+chain,2017: gold_effort_by_area records and fishing hours match,OK,"records=149,032,490 hours=44,270,127.7"
+chain,2017: gold_effort_by_flag_gear records and fishing hours match,OK,"records=149,032,490 hours=44,270,127.7"
+chain,2018: source = Bronze = Silver,OK,"187,120,756 / 187,120,756 / 187,120,756"
+chain,2018: gold_effort_by_time records and fishing hours match,OK,"records=187,120,756 hours=48,882,483.2"
+chain,2018: gold_effort_by_area records and fishing hours match,OK,"records=187,120,756 hours=48,882,483.2"
+chain,2018: gold_effort_by_flag_gear records and fishing hours match,OK,"records=187,120,756 hours=48,882,483.2"
+chain,2019: source = Bronze = Silver,OK,"210,586,555 / 210,586,555 / 210,586,555"
+chain,2019: gold_effort_by_time records and fishing hours match,OK,"records=210,586,555 hours=52,112,615.3"
+chain,2019: gold_effort_by_area records and fishing hours match,OK,"records=210,586,555 hours=52,112,615.3"
+chain,2019: gold_effort_by_flag_gear records and fishing hours match,OK,"records=210,586,555 hours=52,112,615.3"
+chain,2020: source = Bronze = Silver,OK,"237,070,088 / 237,070,088 / 237,070,088"
+chain,2020: gold_effort_by_time records and fishing hours match,OK,"records=237,070,088 hours=52,443,463.3"
+chain,2020: gold_effort_by_area records and fishing hours match,OK,"records=237,070,088 hours=52,443,463.3"
+chain,2020: gold_effort_by_flag_gear records and fishing hours match,OK,"records=237,070,088 hours=52,443,463.3"
+schema,Bronze has 12 columns incl. vessel_class,OK,12 columns
+schema,Silver has 18 columns incl. _silver_id,OK,18 columns
+schema,vessel_class is NULL on all 2012 Bronze rows (read in batches),OK,"rows=13,075,812 filled=0"
+governance,quality_log has 864 rows (9 years x 12 months x 8 entries),OK,864 rows
+governance,quality_log: 0 quarantined and 0 duplicates on real data,OK,
+governance,quality_log covers 108 months,OK,
+governance,lineage_log has 205 links,OK,205 links
+governance,"lineage_log covers bronze, silver and gold",OK,
+governance,table_catalog lists the 5 pipeline tables,OK,
+governance,column documentation coverage is 100%,OK,285 columns in the catalog
+files,phase6/demo1_output.txt,MISSING,
+files,phase6/demo2_output.txt,MISSING,
+files,phase6/demo3_output.txt,MISSING,
+files,phase6/demo4_output.txt,MISSING,
+files,phase6/demo5_output.txt,MISSING,
+files,phase6/demo6_output.txt,MISSING,
+files,governance/quality_log_output.txt,MISSING,
+files,governance/lineage_log_output.txt,MISSING,
+files,governance/catalog_output.txt,MISSING,

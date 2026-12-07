@@ -1,0 +1,4 @@
+stage,version,files,total_mb,avg_file_mb,files_that_could_match,query_median_s,rows,fishing_hours,matching_rows
+1_baseline,23,27,1825.5,67.61,27,0.862,44890523,16581585.06,1308227
+2_compacted,24,24,1733.8,72.24,24,1.12,44890523,16581585.06,1308227
+3_zordered,25,15,1171.2,78.08,14,0.553,44890523,16581585.06,1308227

@@ -1,0 +1,286 @@
+layer,table_name,table_kind,ordinal,column_name,data_type,nullable,is_partition_column,description,description_source
+bronze,fishing_bronze,pipeline,1,date,date,True,False,Observation day,dictionary
+bronze,fishing_bronze,pipeline,2,latitude,double,True,False,Latitude of the lower-left corner of the grid cell,dictionary
+bronze,fishing_bronze,pipeline,3,longitude,double,True,False,Longitude of the lower-left corner of the grid cell,dictionary
+bronze,fishing_bronze,pipeline,4,flag,string,True,False,Vessel flag state (country code),dictionary
+bronze,fishing_bronze,pipeline,5,geartype,string,True,False,Fishing gear type,dictionary
+bronze,fishing_bronze,pipeline,6,hours,double,True,False,Vessel hours present in the cell that day,dictionary
+bronze,fishing_bronze,pipeline,7,fishing_hours,double,True,False,Apparent fishing hours in the cell that day,dictionary
+bronze,fishing_bronze,pipeline,8,mmsi_present,long,True,False,Number of distinct vessels (MMSI) in the cell that day,dictionary
+bronze,fishing_bronze,pipeline,9,_source_file,string,True,False,Daily CSV file the row came from,dictionary
+bronze,fishing_bronze,pipeline,10,_ingested_at,timestamp,True,False,Bronze ingestion time (UTC),dictionary
+bronze,fishing_bronze,pipeline,11,_batch_id,string,True,True,Batch identifier (batch_YYYY),dictionary
+bronze,fishing_bronze,pipeline,12,vessel_class,string,True,False,"SIMULATED column: large_scale or other, derived from geartype",dictionary
+silver,demo2_correction,demo/test,1,_silver_id,string,True,False,"Technical id: md5 of date, latitude, longitude, flag, geartype",dictionary
+silver,demo2_correction,demo/test,2,date,date,True,False,Observation day,dictionary
+silver,demo2_correction,demo/test,3,latitude,double,True,False,Latitude of the lower-left corner of the grid cell,dictionary
+silver,demo2_correction,demo/test,4,longitude,double,True,False,Longitude of the lower-left corner of the grid cell,dictionary
+silver,demo2_correction,demo/test,5,flag,string,True,False,Vessel flag state (country code),dictionary
+silver,demo2_correction,demo/test,6,geartype,string,True,False,Fishing gear type,dictionary
+silver,demo2_correction,demo/test,7,hours,double,True,False,Vessel hours present in the cell that day,dictionary
+silver,demo2_correction,demo/test,8,fishing_hours,double,True,False,Apparent fishing hours in the cell that day,dictionary
+silver,demo2_correction,demo/test,9,mmsi_present,long,True,False,Number of distinct vessels (MMSI) in the cell that day,dictionary
+silver,demo2_correction,demo/test,10,vessel_class,string,True,False,"SIMULATED column: large_scale or other, derived from geartype",dictionary
+silver,demo2_correction,demo/test,11,year,integer,True,False,Calendar year,dictionary
+silver,demo2_correction,demo/test,12,month,integer,True,False,Calendar month,dictionary
+silver,demo2_correction,demo/test,13,fishing_ratio,double,True,False,fishing_hours / hours,dictionary
+silver,demo2_correction,demo/test,14,is_fishing_active,boolean,True,False,True when fishing_hours > 0,dictionary
+silver,demo2_correction,demo/test,15,_source_file,string,True,False,Daily CSV file the row came from,dictionary
+silver,demo2_correction,demo/test,16,_batch_id,string,True,False,Batch identifier (batch_YYYY),dictionary
+silver,demo2_correction,demo/test,17,_ingested_at,timestamp,True,False,Bronze ingestion time (UTC),dictionary
+silver,demo2_correction,demo/test,18,_silver_at,timestamp,True,False,Silver processing time (UTC),dictionary
+silver,demo3_bronze,demo/test,1,date,date,True,False,Observation day,dictionary
+silver,demo3_bronze,demo/test,2,latitude,double,True,False,Latitude of the lower-left corner of the grid cell,dictionary
+silver,demo3_bronze,demo/test,3,longitude,double,True,False,Longitude of the lower-left corner of the grid cell,dictionary
+silver,demo3_bronze,demo/test,4,flag,string,True,False,Vessel flag state (country code),dictionary
+silver,demo3_bronze,demo/test,5,geartype,string,True,False,Fishing gear type,dictionary
+silver,demo3_bronze,demo/test,6,hours,double,True,False,Vessel hours present in the cell that day,dictionary
+silver,demo3_bronze,demo/test,7,fishing_hours,double,True,False,Apparent fishing hours in the cell that day,dictionary
+silver,demo3_bronze,demo/test,8,mmsi_present,long,True,False,Number of distinct vessels (MMSI) in the cell that day,dictionary
+silver,demo3_bronze,demo/test,9,_source_file,string,True,False,Daily CSV file the row came from,dictionary
+silver,demo3_bronze,demo/test,10,_ingested_at,timestamp,True,False,Bronze ingestion time (UTC),dictionary
+silver,demo3_bronze,demo/test,11,_batch_id,string,True,False,Batch identifier (batch_YYYY),dictionary
+silver,demo3_bronze,demo/test,12,vessel_class,string,True,False,"SIMULATED column: large_scale or other, derived from geartype",dictionary
+silver,demo3_deletion_registry,demo/test,1,request_id,string,True,False,undocumented,undocumented
+silver,demo3_deletion_registry,demo/test,2,event,string,True,False,undocumented,undocumented
+silver,demo3_deletion_registry,demo/test,3,layer,string,True,False,"Medallion layer (bronze, silver, gold)",dictionary
+silver,demo3_deletion_registry,demo/test,4,table,string,True,False,undocumented,undocumented
+silver,demo3_deletion_registry,demo/test,5,predicate,string,True,False,undocumented,undocumented
+silver,demo3_deletion_registry,demo/test,6,reason,string,True,False,undocumented,undocumented
+silver,demo3_deletion_registry,demo/test,7,version_before,long,True,False,undocumented,undocumented
+silver,demo3_deletion_registry,demo/test,8,version_after,long,True,False,undocumented,undocumented
+silver,demo3_deletion_registry,demo/test,9,rows_deleted,long,True,False,undocumented,undocumented
+silver,demo3_deletion_registry,demo/test,10,rows_remaining,long,True,False,undocumented,undocumented
+silver,demo3_deletion_registry,demo/test,11,note,string,True,False,"Extra remark, e.g. simulated schema change or recomputation",dictionary
+silver,demo3_deletion_registry,demo/test,12,event_time_utc,string,True,False,undocumented,undocumented
+silver,demo3_gold,demo/test,1,year,integer,True,False,Calendar year,dictionary
+silver,demo3_gold,demo/test,2,flag,string,True,False,Vessel flag state (country code),dictionary
+silver,demo3_gold,demo/test,3,geartype,string,True,False,Fishing gear type,dictionary
+silver,demo3_gold,demo/test,4,n_records,long,True,False,Number of Silver records aggregated,dictionary
+silver,demo3_gold,demo/test,5,total_hours,double,True,False,Sum of hours,dictionary
+silver,demo3_gold,demo/test,6,total_fishing_hours,double,True,False,Sum of fishing_hours,dictionary
+silver,demo3_silver,demo/test,1,_silver_id,string,True,False,"Technical id: md5 of date, latitude, longitude, flag, geartype",dictionary
+silver,demo3_silver,demo/test,2,date,date,True,False,Observation day,dictionary
+silver,demo3_silver,demo/test,3,latitude,double,True,False,Latitude of the lower-left corner of the grid cell,dictionary
+silver,demo3_silver,demo/test,4,longitude,double,True,False,Longitude of the lower-left corner of the grid cell,dictionary
+silver,demo3_silver,demo/test,5,flag,string,True,False,Vessel flag state (country code),dictionary
+silver,demo3_silver,demo/test,6,geartype,string,True,False,Fishing gear type,dictionary
+silver,demo3_silver,demo/test,7,hours,double,True,False,Vessel hours present in the cell that day,dictionary
+silver,demo3_silver,demo/test,8,fishing_hours,double,True,False,Apparent fishing hours in the cell that day,dictionary
+silver,demo3_silver,demo/test,9,mmsi_present,long,True,False,Number of distinct vessels (MMSI) in the cell that day,dictionary
+silver,demo3_silver,demo/test,10,vessel_class,string,True,False,"SIMULATED column: large_scale or other, derived from geartype",dictionary
+silver,demo3_silver,demo/test,11,year,integer,True,False,Calendar year,dictionary
+silver,demo3_silver,demo/test,12,month,integer,True,False,Calendar month,dictionary
+silver,demo3_silver,demo/test,13,fishing_ratio,double,True,False,fishing_hours / hours,dictionary
+silver,demo3_silver,demo/test,14,is_fishing_active,boolean,True,False,True when fishing_hours > 0,dictionary
+silver,demo3_silver,demo/test,15,_source_file,string,True,False,Daily CSV file the row came from,dictionary
+silver,demo3_silver,demo/test,16,_batch_id,string,True,False,Batch identifier (batch_YYYY),dictionary
+silver,demo3_silver,demo/test,17,_ingested_at,timestamp,True,False,Bronze ingestion time (UTC),dictionary
+silver,demo3_silver,demo/test,18,_silver_at,timestamp,True,False,Silver processing time (UTC),dictionary
+silver,demo4_constrained,demo/test,1,_silver_id,string,True,False,"Technical id: md5 of date, latitude, longitude, flag, geartype",dictionary
+silver,demo4_constrained,demo/test,2,date,date,True,False,Observation day,dictionary
+silver,demo4_constrained,demo/test,3,latitude,double,True,False,Latitude of the lower-left corner of the grid cell,dictionary
+silver,demo4_constrained,demo/test,4,longitude,double,True,False,Longitude of the lower-left corner of the grid cell,dictionary
+silver,demo4_constrained,demo/test,5,flag,string,True,False,Vessel flag state (country code),dictionary
+silver,demo4_constrained,demo/test,6,geartype,string,True,False,Fishing gear type,dictionary
+silver,demo4_constrained,demo/test,7,hours,double,True,False,Vessel hours present in the cell that day,dictionary
+silver,demo4_constrained,demo/test,8,fishing_hours,double,True,False,Apparent fishing hours in the cell that day,dictionary
+silver,demo4_constrained,demo/test,9,mmsi_present,long,True,False,Number of distinct vessels (MMSI) in the cell that day,dictionary
+silver,demo4_constrained,demo/test,10,vessel_class,string,True,False,"SIMULATED column: large_scale or other, derived from geartype",dictionary
+silver,demo4_constrained,demo/test,11,year,integer,True,False,Calendar year,dictionary
+silver,demo4_constrained,demo/test,12,month,integer,True,False,Calendar month,dictionary
+silver,demo4_constrained,demo/test,13,fishing_ratio,double,True,False,fishing_hours / hours,dictionary
+silver,demo4_constrained,demo/test,14,is_fishing_active,boolean,True,False,True when fishing_hours > 0,dictionary
+silver,demo4_constrained,demo/test,15,_source_file,string,True,False,Daily CSV file the row came from,dictionary
+silver,demo4_constrained,demo/test,16,_batch_id,string,True,False,Batch identifier (batch_YYYY),dictionary
+silver,demo4_constrained,demo/test,17,_ingested_at,timestamp,True,False,Bronze ingestion time (UTC),dictionary
+silver,demo4_constrained,demo/test,18,_silver_at,timestamp,True,False,Silver processing time (UTC),dictionary
+silver,demo4_unconstrained,demo/test,1,_silver_id,string,True,False,"Technical id: md5 of date, latitude, longitude, flag, geartype",dictionary
+silver,demo4_unconstrained,demo/test,2,date,date,True,False,Observation day,dictionary
+silver,demo4_unconstrained,demo/test,3,latitude,double,True,False,Latitude of the lower-left corner of the grid cell,dictionary
+silver,demo4_unconstrained,demo/test,4,longitude,double,True,False,Longitude of the lower-left corner of the grid cell,dictionary
+silver,demo4_unconstrained,demo/test,5,flag,string,True,False,Vessel flag state (country code),dictionary
+silver,demo4_unconstrained,demo/test,6,geartype,string,True,False,Fishing gear type,dictionary
+silver,demo4_unconstrained,demo/test,7,hours,double,True,False,Vessel hours present in the cell that day,dictionary
+silver,demo4_unconstrained,demo/test,8,fishing_hours,double,True,False,Apparent fishing hours in the cell that day,dictionary
+silver,demo4_unconstrained,demo/test,9,mmsi_present,long,True,False,Number of distinct vessels (MMSI) in the cell that day,dictionary
+silver,demo4_unconstrained,demo/test,10,vessel_class,string,True,False,"SIMULATED column: large_scale or other, derived from geartype",dictionary
+silver,demo4_unconstrained,demo/test,11,year,integer,True,False,Calendar year,dictionary
+silver,demo4_unconstrained,demo/test,12,month,integer,True,False,Calendar month,dictionary
+silver,demo4_unconstrained,demo/test,13,fishing_ratio,double,True,False,fishing_hours / hours,dictionary
+silver,demo4_unconstrained,demo/test,14,is_fishing_active,boolean,True,False,True when fishing_hours > 0,dictionary
+silver,demo4_unconstrained,demo/test,15,_source_file,string,True,False,Daily CSV file the row came from,dictionary
+silver,demo4_unconstrained,demo/test,16,_batch_id,string,True,False,Batch identifier (batch_YYYY),dictionary
+silver,demo4_unconstrained,demo/test,17,_ingested_at,timestamp,True,False,Bronze ingestion time (UTC),dictionary
+silver,demo4_unconstrained,demo/test,18,_silver_at,timestamp,True,False,Silver processing time (UTC),dictionary
+silver,demo5_history,demo/test,1,_silver_id,string,True,False,"Technical id: md5 of date, latitude, longitude, flag, geartype",dictionary
+silver,demo5_history,demo/test,2,date,date,True,False,Observation day,dictionary
+silver,demo5_history,demo/test,3,latitude,double,True,False,Latitude of the lower-left corner of the grid cell,dictionary
+silver,demo5_history,demo/test,4,longitude,double,True,False,Longitude of the lower-left corner of the grid cell,dictionary
+silver,demo5_history,demo/test,5,flag,string,True,False,Vessel flag state (country code),dictionary
+silver,demo5_history,demo/test,6,geartype,string,True,False,Fishing gear type,dictionary
+silver,demo5_history,demo/test,7,hours,double,True,False,Vessel hours present in the cell that day,dictionary
+silver,demo5_history,demo/test,8,fishing_hours,double,True,False,Apparent fishing hours in the cell that day,dictionary
+silver,demo5_history,demo/test,9,mmsi_present,long,True,False,Number of distinct vessels (MMSI) in the cell that day,dictionary
+silver,demo5_history,demo/test,10,vessel_class,string,True,False,"SIMULATED column: large_scale or other, derived from geartype",dictionary
+silver,demo5_history,demo/test,11,year,integer,True,False,Calendar year,dictionary
+silver,demo5_history,demo/test,12,month,integer,True,False,Calendar month,dictionary
+silver,demo5_history,demo/test,13,fishing_ratio,double,True,False,fishing_hours / hours,dictionary
+silver,demo5_history,demo/test,14,is_fishing_active,boolean,True,False,True when fishing_hours > 0,dictionary
+silver,demo5_history,demo/test,15,_source_file,string,True,False,Daily CSV file the row came from,dictionary
+silver,demo5_history,demo/test,16,_batch_id,string,True,False,Batch identifier (batch_YYYY),dictionary
+silver,demo5_history,demo/test,17,_ingested_at,timestamp,True,False,Bronze ingestion time (UTC),dictionary
+silver,demo5_history,demo/test,18,_silver_at,timestamp,True,False,Silver processing time (UTC),dictionary
+silver,demo6_optimize,demo/test,1,_silver_id,string,True,False,"Technical id: md5 of date, latitude, longitude, flag, geartype",dictionary
+silver,demo6_optimize,demo/test,2,date,date,True,False,Observation day,dictionary
+silver,demo6_optimize,demo/test,3,latitude,double,True,False,Latitude of the lower-left corner of the grid cell,dictionary
+silver,demo6_optimize,demo/test,4,longitude,double,True,False,Longitude of the lower-left corner of the grid cell,dictionary
+silver,demo6_optimize,demo/test,5,flag,string,True,False,Vessel flag state (country code),dictionary
+silver,demo6_optimize,demo/test,6,geartype,string,True,False,Fishing gear type,dictionary
+silver,demo6_optimize,demo/test,7,hours,double,True,False,Vessel hours present in the cell that day,dictionary
+silver,demo6_optimize,demo/test,8,fishing_hours,double,True,False,Apparent fishing hours in the cell that day,dictionary
+silver,demo6_optimize,demo/test,9,mmsi_present,long,True,False,Number of distinct vessels (MMSI) in the cell that day,dictionary
+silver,demo6_optimize,demo/test,10,vessel_class,string,True,False,"SIMULATED column: large_scale or other, derived from geartype",dictionary
+silver,demo6_optimize,demo/test,11,year,integer,True,True,Calendar year,dictionary
+silver,demo6_optimize,demo/test,12,month,integer,True,True,Calendar month,dictionary
+silver,demo6_optimize,demo/test,13,fishing_ratio,double,True,False,fishing_hours / hours,dictionary
+silver,demo6_optimize,demo/test,14,is_fishing_active,boolean,True,False,True when fishing_hours > 0,dictionary
+silver,demo6_optimize,demo/test,15,_source_file,string,True,False,Daily CSV file the row came from,dictionary
+silver,demo6_optimize,demo/test,16,_batch_id,string,True,False,Batch identifier (batch_YYYY),dictionary
+silver,demo6_optimize,demo/test,17,_ingested_at,timestamp,True,False,Bronze ingestion time (UTC),dictionary
+silver,demo6_optimize,demo/test,18,_silver_at,timestamp,True,False,Silver processing time (UTC),dictionary
+silver,fishing_silver,pipeline,1,_silver_id,string,True,False,"Technical id: md5 of date, latitude, longitude, flag, geartype",dictionary
+silver,fishing_silver,pipeline,2,date,date,True,False,Observation day,dictionary
+silver,fishing_silver,pipeline,3,latitude,double,True,False,Latitude of the lower-left corner of the grid cell,dictionary
+silver,fishing_silver,pipeline,4,longitude,double,True,False,Longitude of the lower-left corner of the grid cell,dictionary
+silver,fishing_silver,pipeline,5,flag,string,True,False,Vessel flag state (country code),dictionary
+silver,fishing_silver,pipeline,6,geartype,string,True,False,Fishing gear type,dictionary
+silver,fishing_silver,pipeline,7,hours,double,True,False,Vessel hours present in the cell that day,dictionary
+silver,fishing_silver,pipeline,8,fishing_hours,double,True,False,Apparent fishing hours in the cell that day,dictionary
+silver,fishing_silver,pipeline,9,mmsi_present,long,True,False,Number of distinct vessels (MMSI) in the cell that day,dictionary
+silver,fishing_silver,pipeline,10,vessel_class,string,True,False,"SIMULATED column: large_scale or other, derived from geartype",dictionary
+silver,fishing_silver,pipeline,11,year,integer,True,True,Calendar year,dictionary
+silver,fishing_silver,pipeline,12,month,integer,True,True,Calendar month,dictionary
+silver,fishing_silver,pipeline,13,fishing_ratio,double,True,False,fishing_hours / hours,dictionary
+silver,fishing_silver,pipeline,14,is_fishing_active,boolean,True,False,True when fishing_hours > 0,dictionary
+silver,fishing_silver,pipeline,15,_source_file,string,True,False,Daily CSV file the row came from,dictionary
+silver,fishing_silver,pipeline,16,_batch_id,string,True,False,Batch identifier (batch_YYYY),dictionary
+silver,fishing_silver,pipeline,17,_ingested_at,timestamp,True,False,Bronze ingestion time (UTC),dictionary
+silver,fishing_silver,pipeline,18,_silver_at,timestamp,True,False,Silver processing time (UTC),dictionary
+silver,ref_flags,pipeline,1,flag,string,True,False,Vessel flag state (country code),dictionary
+silver,ref_flags,pipeline,2,country_name_fr,string,True,False,"French country name, or 'Non mappé'",dictionary
+silver,ref_flags,pipeline,3,is_mapped,boolean,True,False,True when the flag has a country name,dictionary
+silver,ref_geartype,pipeline,1,geartype,string,True,False,Fishing gear type,dictionary
+silver,ref_geartype,pipeline,2,geartype_label_fr,string,True,False,French gear label,dictionary
+silver,ref_geartype,pipeline,3,gear_category,string,True,False,Gear category (7 groups),dictionary
+silver,silver_merge_demo,demo/test,1,_silver_id,string,True,False,"Technical id: md5 of date, latitude, longitude, flag, geartype",dictionary
+silver,silver_merge_demo,demo/test,2,date,date,True,False,Observation day,dictionary
+silver,silver_merge_demo,demo/test,3,latitude,double,True,False,Latitude of the lower-left corner of the grid cell,dictionary
+silver,silver_merge_demo,demo/test,4,longitude,double,True,False,Longitude of the lower-left corner of the grid cell,dictionary
+silver,silver_merge_demo,demo/test,5,flag,string,True,False,Vessel flag state (country code),dictionary
+silver,silver_merge_demo,demo/test,6,geartype,string,True,False,Fishing gear type,dictionary
+silver,silver_merge_demo,demo/test,7,hours,double,True,False,Vessel hours present in the cell that day,dictionary
+silver,silver_merge_demo,demo/test,8,fishing_hours,double,True,False,Apparent fishing hours in the cell that day,dictionary
+silver,silver_merge_demo,demo/test,9,mmsi_present,long,True,False,Number of distinct vessels (MMSI) in the cell that day,dictionary
+silver,silver_merge_demo,demo/test,10,vessel_class,string,True,False,"SIMULATED column: large_scale or other, derived from geartype",dictionary
+silver,silver_merge_demo,demo/test,11,year,integer,True,False,Calendar year,dictionary
+silver,silver_merge_demo,demo/test,12,month,integer,True,False,Calendar month,dictionary
+silver,silver_merge_demo,demo/test,13,fishing_ratio,double,True,False,fishing_hours / hours,dictionary
+silver,silver_merge_demo,demo/test,14,is_fishing_active,boolean,True,False,True when fishing_hours > 0,dictionary
+silver,silver_merge_demo,demo/test,15,_source_file,string,True,False,Daily CSV file the row came from,dictionary
+silver,silver_merge_demo,demo/test,16,_batch_id,string,True,False,Batch identifier (batch_YYYY),dictionary
+silver,silver_merge_demo,demo/test,17,_ingested_at,timestamp,True,False,Bronze ingestion time (UTC),dictionary
+silver,silver_merge_demo,demo/test,18,_silver_at,timestamp,True,False,Silver processing time (UTC),dictionary
+silver,test_quarantine,demo/test,1,date,date,True,False,Observation day,dictionary
+silver,test_quarantine,demo/test,2,latitude,double,True,False,Latitude of the lower-left corner of the grid cell,dictionary
+silver,test_quarantine,demo/test,3,longitude,double,True,False,Longitude of the lower-left corner of the grid cell,dictionary
+silver,test_quarantine,demo/test,4,flag,string,True,False,Vessel flag state (country code),dictionary
+silver,test_quarantine,demo/test,5,geartype,string,True,False,Fishing gear type,dictionary
+silver,test_quarantine,demo/test,6,hours,double,True,False,Vessel hours present in the cell that day,dictionary
+silver,test_quarantine,demo/test,7,fishing_hours,double,True,False,Apparent fishing hours in the cell that day,dictionary
+silver,test_quarantine,demo/test,8,mmsi_present,long,True,False,Number of distinct vessels (MMSI) in the cell that day,dictionary
+silver,test_quarantine,demo/test,9,_silver_id,string,True,False,"Technical id: md5 of date, latitude, longitude, flag, geartype",dictionary
+silver,test_quarantine,demo/test,10,reject_reason,string,True,False,Rules failed by a rejected row,dictionary
+silver,test_quarantine,demo/test,11,_quarantined_at,timestamp,True,False,undocumented,undocumented
+silver,test_schema_evolution,demo/test,1,date,date,True,False,Observation day,dictionary
+silver,test_schema_evolution,demo/test,2,latitude,double,True,False,Latitude of the lower-left corner of the grid cell,dictionary
+silver,test_schema_evolution,demo/test,3,longitude,double,True,False,Longitude of the lower-left corner of the grid cell,dictionary
+silver,test_schema_evolution,demo/test,4,flag,string,True,False,Vessel flag state (country code),dictionary
+silver,test_schema_evolution,demo/test,5,geartype,string,True,False,Fishing gear type,dictionary
+silver,test_schema_evolution,demo/test,6,hours,double,True,False,Vessel hours present in the cell that day,dictionary
+silver,test_schema_evolution,demo/test,7,fishing_hours,double,True,False,Apparent fishing hours in the cell that day,dictionary
+silver,test_schema_evolution,demo/test,8,mmsi_present,long,True,False,Number of distinct vessels (MMSI) in the cell that day,dictionary
+silver,test_schema_evolution,demo/test,9,vessel_class,string,True,False,"SIMULATED column: large_scale or other, derived from geartype",dictionary
+silver,test_silver,demo/test,1,date,date,True,False,Observation day,dictionary
+silver,test_silver,demo/test,2,latitude,double,True,False,Latitude of the lower-left corner of the grid cell,dictionary
+silver,test_silver,demo/test,3,longitude,double,True,False,Longitude of the lower-left corner of the grid cell,dictionary
+silver,test_silver,demo/test,4,flag,string,True,False,Vessel flag state (country code),dictionary
+silver,test_silver,demo/test,5,geartype,string,True,False,Fishing gear type,dictionary
+silver,test_silver,demo/test,6,hours,double,True,False,Vessel hours present in the cell that day,dictionary
+silver,test_silver,demo/test,7,fishing_hours,double,True,False,Apparent fishing hours in the cell that day,dictionary
+silver,test_silver,demo/test,8,mmsi_present,long,True,False,Number of distinct vessels (MMSI) in the cell that day,dictionary
+silver,test_silver,demo/test,9,_silver_id,string,True,False,"Technical id: md5 of date, latitude, longitude, flag, geartype",dictionary
+silver,test_silver,demo/test,10,reject_reason,string,True,False,Rules failed by a rejected row,dictionary
+silver,test_silver,demo/test,11,_silver_at,timestamp,True,False,Silver processing time (UTC),dictionary
+gold,gold_effort_by_area,pipeline,1,year,integer,True,True,Calendar year,dictionary
+gold,gold_effort_by_area,pipeline,2,month,integer,True,False,Calendar month,dictionary
+gold,gold_effort_by_area,pipeline,3,cell_lat,integer,True,False,Floor of latitude (1-degree cell),dictionary
+gold,gold_effort_by_area,pipeline,4,cell_lon,integer,True,False,Floor of longitude (1-degree cell),dictionary
+gold,gold_effort_by_area,pipeline,5,n_records,"decimal(38,0)",True,False,Number of Silver records aggregated,dictionary
+gold,gold_effort_by_area,pipeline,6,total_hours,double,True,False,Sum of hours,dictionary
+gold,gold_effort_by_area,pipeline,7,total_fishing_hours,double,True,False,Sum of fishing_hours,dictionary
+gold,gold_effort_by_flag_gear,pipeline,1,year,integer,True,True,Calendar year,dictionary
+gold,gold_effort_by_flag_gear,pipeline,2,flag,string,True,False,Vessel flag state (country code),dictionary
+gold,gold_effort_by_flag_gear,pipeline,3,country_name_fr,string,True,False,"French country name, or 'Non mappé'",dictionary
+gold,gold_effort_by_flag_gear,pipeline,4,geartype,string,True,False,Fishing gear type,dictionary
+gold,gold_effort_by_flag_gear,pipeline,5,geartype_label_fr,string,True,False,French gear label,dictionary
+gold,gold_effort_by_flag_gear,pipeline,6,gear_category,string,True,False,Gear category (7 groups),dictionary
+gold,gold_effort_by_flag_gear,pipeline,7,n_records,"decimal(38,0)",True,False,Number of Silver records aggregated,dictionary
+gold,gold_effort_by_flag_gear,pipeline,8,total_hours,double,True,False,Sum of hours,dictionary
+gold,gold_effort_by_flag_gear,pipeline,9,total_fishing_hours,double,True,False,Sum of fishing_hours,dictionary
+gold,gold_effort_by_flag_gear,pipeline,10,fishing_share,double,True,False,total_fishing_hours / total_hours,dictionary
+gold,gold_effort_by_time,pipeline,1,year,integer,True,True,Calendar year,dictionary
+gold,gold_effort_by_time,pipeline,2,month,integer,True,False,Calendar month,dictionary
+gold,gold_effort_by_time,pipeline,3,n_records,"decimal(38,0)",True,False,Number of Silver records aggregated,dictionary
+gold,gold_effort_by_time,pipeline,4,total_hours,double,True,False,Sum of hours,dictionary
+gold,gold_effort_by_time,pipeline,5,total_fishing_hours,double,True,False,Sum of fishing_hours,dictionary
+gold,gold_effort_by_time,pipeline,6,fishing_share,double,True,False,total_fishing_hours / total_hours,dictionary
+gold,gold_effort_by_time,pipeline,7,n_flags,long,True,False,Distinct flags,dictionary
+gold,gold_effort_by_time,pipeline,8,n_gear_types,long,True,False,Distinct gear types,dictionary
+gold,gold_effort_by_time,pipeline,9,n_cells,long,True,False,Distinct 1-degree cells,dictionary
+governance,lineage_log,governance,1,link_id,long,True,False,Sequential lineage link identifier,dictionary
+governance,lineage_log,governance,2,layer,string,True,False,"Medallion layer (bronze, silver, gold)",dictionary
+governance,lineage_log,governance,3,target_table,string,True,False,Table produced by this link,dictionary
+governance,lineage_log,governance,4,target_version,long,True,False,Version of the target table,dictionary
+governance,lineage_log,governance,5,target_commit_utc,string,True,False,Commit time of the target version (UTC),dictionary
+governance,lineage_log,governance,6,target_operation,string,True,False,Delta operation of the target commit,dictionary
+governance,lineage_log,governance,7,target_partition,string,True,False,Partition written by the commit,dictionary
+governance,lineage_log,governance,8,rows_added,long,True,False,"Rows added by the commit, from file statistics",dictionary
+governance,lineage_log,governance,9,source_table,string,True,False,Table the target was built from,dictionary
+governance,lineage_log,governance,10,source_version,long,True,False,Version of the source table that was read,dictionary
+governance,lineage_log,governance,11,source_detail,string,True,False,Description of the source data used,dictionary
+governance,lineage_log,governance,12,link_method,string,True,False,How the link was established,dictionary
+governance,lineage_log,governance,13,confidence,string,True,False,"documented, verified or reconstructed",dictionary
+governance,lineage_log,governance,14,note,string,True,False,"Extra remark, e.g. simulated schema change or recomputation",dictionary
+governance,quality_log,governance,1,source,string,True,False,Origin of the result: real_data or injected_test_SIMULATED,dictionary
+governance,quality_log,governance,2,batch_id,string,True,False,Batch identifier the rule was evaluated on,dictionary
+governance,quality_log,governance,3,year,long,True,True,Calendar year,dictionary
+governance,quality_log,governance,4,month,long,True,False,Calendar month,dictionary
+governance,quality_log,governance,5,rule_id,string,True,False,Quality rule identifier,dictionary
+governance,quality_log,governance,6,rows_checked,long,True,False,Rows evaluated,dictionary
+governance,quality_log,governance,7,rows_failed,long,True,False,Rows failing the rule,dictionary
+governance,quality_log,governance,8,failed_pct,double,True,False,rows_failed as a percentage of rows_checked,dictionary
+governance,quality_log,governance,9,status,string,True,False,PASS or ROWS_FAILED,dictionary
+governance,quality_log,governance,10,silver_rows,long,True,False,Rows present in Silver for that month,dictionary
+governance,quality_log,governance,11,run_at_utc,string,True,False,Time the quality check ran (UTC),dictionary
+governance,quality_log_test,governance,1,source,string,True,False,Origin of the result: real_data or injected_test_SIMULATED,dictionary
+governance,quality_log_test,governance,2,batch_id,string,True,False,Batch identifier the rule was evaluated on,dictionary
+governance,quality_log_test,governance,3,rule_id,string,True,False,Quality rule identifier,dictionary
+governance,quality_log_test,governance,4,rows_checked,long,True,False,Rows evaluated,dictionary
+governance,quality_log_test,governance,5,rows_failed,long,True,False,Rows failing the rule,dictionary
+governance,quality_log_test,governance,6,run_at_utc,string,True,False,Time the quality check ran (UTC),dictionary
+governance,quality_rules,governance,1,rule_id,string,True,False,Quality rule identifier,dictionary
+governance,quality_rules,governance,2,description,string,True,False,Rule description,dictionary
+governance,quality_rules,governance,3,condition_sql,string,True,False,SQL condition a valid row must satisfy,dictionary
+governance,quality_rules,governance,4,layer,string,True,False,"Medallion layer (bronze, silver, gold)",dictionary
+governance,quality_rules,governance,5,action_on_failure,string,True,False,What happens to a row failing the rule,dictionary

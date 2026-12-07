@@ -1,0 +1,7 @@
+test,batch_rows,result,version_before,version_after,rows_before,rows_after,error
+A. 100 valid rows,100,ACCEPTED,3,4,111351,111451,
+"B. 1,000 rows, only 1 has fishing_hours > hours",1000,REJECTED,4,4,111451,111451,DeltaError: Generic DeltaTable error: External error: Invalid data found: 1 rows failed validation check.
+"C. 50 rows, 1 has hours = -1",50,REJECTED,4,4,111451,111451,DeltaError: Generic DeltaTable error: External error: Invalid data found: 1 rows failed validation check.
+"D. 50 rows, 1 has latitude = 95",50,REJECTED,4,4,111451,111451,DeltaError: Generic DeltaTable error: External error: Invalid data found: 1 rows failed validation check.
+"E. same 1,000-row batch, no constraint",1000,ACCEPTED,0,1,111351,112351,
+F. add constraint to polluted table,0,REFUSED,,,,,DeltaError: Generic DeltaTable error: External error: Invalid data found: 1 rows failed validation check.

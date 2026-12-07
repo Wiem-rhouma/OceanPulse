@@ -1,0 +1,5 @@
+version,committed_utc,operation,metrics
+0,2026-12-05 19:08:01,WRITE,"{'num_added_files': 1, 'num_removed_files': 0, 'num_partitions': 0, 'num_added_rows': 111351, 'execution_time_ms': 222, 'num_retries': 0}"
+1,2026-12-05 19:08:04,MERGE,"{'num_source_rows': 1000, 'num_target_rows_inserted': 0, 'num_target_rows_updated': 1000, 'num_target_rows_deleted': 0, 'num_target_rows_copied': 110351, 'num_output_rows': 111351, 'num_target_files_scanned': 0, 'num_target_files_skipped_during_scan': 1, 'num_target_files_added': 1, 'num_target_files_removed': 1, 'execution_time_ms': 344, 'scan_time_ms': 209, 'rewrite_time_ms': 105}"
+2,2026-12-05 19:08:11,WRITE,"{'num_added_files': 1, 'num_removed_files': 0, 'num_partitions': 0, 'num_added_rows': 100, 'execution_time_ms': 8, 'num_retries': 0}"
+3,2026-12-05 19:08:14,RESTORE,"{'numRemovedFile': 2, 'numRestoredFile': 1}"

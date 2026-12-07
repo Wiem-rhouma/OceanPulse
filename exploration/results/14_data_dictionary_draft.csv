@@ -1,0 +1,9 @@
+column,csv_name,target_type,description,nulls,min,max
+date,date,DATE,Observation day,0,2012-01-01,2020-12-31
+latitude,cell_ll_lat,DOUBLE,Latitude of the lower-left corner of the grid cell,0,-89.99,88.57
+longitude,cell_ll_lon,DOUBLE,Longitude of the lower-left corner of the grid cell,0,-180.0,179.99
+flag,flag,VARCHAR,Vessel flag state (country code),0,ABW,ZMB
+geartype,geartype,VARCHAR,Fishing gear type,0,dredge_fishing,tuna_purse_seines
+hours,hours,DOUBLE,Vessel hours present in the cell that day,0,0.0,2113.2147
+fishing_hours,fishing_hours,DOUBLE,Apparent fishing hours in the cell that day,0,0.0,487.1205
+mmsi_present,mmsi_present,BIGINT,Number of distinct vessels (MMSI) in the cell that day,0,1,467

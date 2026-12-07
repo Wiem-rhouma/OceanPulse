@@ -27,3 +27,13 @@ data/*
 .idea/
 .DS_Store
 Thumbs.db
+
+# SeaweedFS credentials
+config/seaweedfs/s3.json
+.env
+data/
+exploration/parquet/
+exploration/duckdb_temp/
+*.duckdb
+.venv/
+__pycache__/

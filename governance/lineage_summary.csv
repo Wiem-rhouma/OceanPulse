@@ -1,0 +1,10 @@
+year,bronze_commits,silver_commits,gold_current_versions,gold_read_silver_version
+2012,v0-v0,v0-v11,"time=v10, area=v10, flag_gear=v10",107
+2013,v1-v1,v12-v23,"time=v2, area=v2, flag_gear=v2",107
+2014,v2-v2,v24-v35,"time=v3, area=v3, flag_gear=v3",107
+2015,v3-v3,v36-v47,"time=v4, area=v4, flag_gear=v4",107
+2016,v4-v4,v48-v59,"time=v5, area=v5, flag_gear=v5",107
+2017,v5-v5,v60-v71,"time=v6, area=v6, flag_gear=v6",107
+2018,v6-v17,v72-v83,"time=v7, area=v7, flag_gear=v7",107
+2019,v18-v29,v84-v95,"time=v8, area=v8, flag_gear=v8",107
+2020,v30-v41,v96-v107,"time=v9, area=v9, flag_gear=v9",107

@@ -1,0 +1,8 @@
+rule_id,description,condition_sql,layer,action_on_failure
+R1_coordinates,"latitude in [-90, 90] and longitude in [-180, 180]",latitude BETWEEN -90 AND 90 AND longitude BETWEEN -180 AND 180,silver,quarantine
+R2_date_range,date between 2012-01-01 and 2020-12-31,date BETWEEN DATE '2012-01-01' AND DATE '2020-12-31',silver,quarantine
+R3_flag_missing,flag is not null and not empty,flag IS NOT NULL AND TRIM(flag) <> '',silver,quarantine
+R4_geartype_unknown,geartype is one of the 16 known gear types,"geartype IN ('dredge_fishing','drifting_longlines','fishing','fixed_gear','other_purse_seines','other_seines','pole_and_line','pots_and_traps','purse_seines','seiners','set_gillnets','set_longlines','squid_jigger','trawlers','trollers','tuna_purse_seines')",silver,quarantine
+R5_negative_hours,hours >= 0 and fishing_hours >= 0,hours >= 0 AND fishing_hours >= 0,silver,quarantine
+R6_fishing_gt_hours,fishing_hours <= hours,fishing_hours <= hours,silver,quarantine
+D1_duplicate,"one row per _silver_id (date, latitude, longitude, flag, geartype)",row_number() over (partition by _silver_id) = 1,silver,drop (keep first)

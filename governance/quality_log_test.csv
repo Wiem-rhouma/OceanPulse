@@ -1,0 +1,9 @@
+source,batch_id,rule_id,rows_checked,rows_failed,run_at_utc
+injected_test_SIMULATED,test_2020-06-01,R1_coordinates,20000,2000,2026-12-07 11:47:40
+injected_test_SIMULATED,test_2020-06-01,R2_date_range,20000,2000,2026-12-07 11:47:40
+injected_test_SIMULATED,test_2020-06-01,R3_flag_missing,20000,2000,2026-12-07 11:47:40
+injected_test_SIMULATED,test_2020-06-01,R4_geartype_unknown,20000,2000,2026-12-07 11:47:40
+injected_test_SIMULATED,test_2020-06-01,R5_negative_hours,20000,2000,2026-12-07 11:47:40
+injected_test_SIMULATED,test_2020-06-01,R6_fishing_gt_hours,20000,4000,2026-12-07 11:47:40
+injected_test_SIMULATED,test_2020-06-01,ANY_RULE_quarantined,20000,12000,2026-12-07 11:47:40
+injected_test_SIMULATED,test_2020-06-01,D1_duplicate,20000,2000,2026-12-07 11:47:40
